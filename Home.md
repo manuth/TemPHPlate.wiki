@@ -5,10 +5,10 @@
 Welcome to the TemPHPlate-Wiki!  
 _TemPHPlate - PHP made easy!_
 
-![MarkdownPreview]
-Create pages using **Markdown** or...
+![MarkdownPreview]  
+Create pages using ***Markdown*** or...
 
-![OOPPHPPreview]
+![OOPPHPPreview]  
 Program your pages using ***Object Oriented PHP***-code
 
 TemPHPlate allows you to create Websites, Templates and Pages giving you the full control over your website's code.  
