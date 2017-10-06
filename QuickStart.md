@@ -42,11 +42,11 @@ Create a new file inside the folder `/Pages/`.
 Have a look at the [Basic Templates](#basic-templates)-section for help.
 
 You can create following kinds of files:  
-An object-oriented PHP-file (`.php`)
-A `Markdown`-file (`.md`)
-A PHP-snippet (`.inc.php`)
-An HTML-page (`.html`)
-A plain text-file (no markup) (`.txt`)
+  - An object-oriented PHP-file (`.php`)
+  - A `Markdown`-file (`.md`)
+  - A PHP-snippet (`.inc.php`)
+  - An HTML-page (`.html`)
+  - A plain text-file (no markup) (`.txt`)
 
 Open up your browser and navigate to `{ TemPHPlate-root }/{ The file-name (without extension) }` in order to see the result.
 
@@ -118,6 +118,39 @@ Plain Text (`.txt`)
 # Plain <i>Text</i>
 This is plain text...
 Plain text-files don't support any kind of markup (not even html)
+```
+
+Object-Oriented PHP (`.php`)
+```php
+<?php
+    namespace { Your Namespace }\Pages;
+    use System\Web;
+    use ManuTh\TemPHPlate\Templates\BootstrapTemplate;
+    {
+        class { FileName (without extension) } extends Web\Page
+        {
+            public function Page()
+            {
+                $this->Template = new BootstrapTemplate($this);
+            }
+
+            protected function DrawInternal()
+            {
+                echo '
+                    <div class="container">
+                        <h1>TemPHPlate</h1>
+                        <p>
+                            <img src="./meme.jpg" />
+                        </p>
+                        <p>
+                            Next you may wanna edit your menu-bar.<br />
+                            Open up <code>/Properties/MenuBar.json</code> for doing so.
+                        </p>
+                    </div>';
+            }
+        }
+    }
+?>
 ```
 
 <!--- References -->
