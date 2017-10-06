@@ -50,6 +50,10 @@ A plain text-file (no markup) (`.txt`)
 
 Open up your browser and navigate to `{ TemPHPlate-root }/{ The file-name (without extension) }` in order to see the result.
 
+That's it!  
+You made it through the "Quick Start"-guide!  
+Head over to the ["Getting Started"][GettingStarted]-page if you want to learn more about TemPHPlate.
+
 ## Basic Templates
 
 `Markdown`-file (`.md`)
@@ -122,3 +126,4 @@ Plain text-files don't support any kind of markup (not even html)
 [WAMP]: [http://www.wampserver.com/]
 [WampUpgrade]: https://john-dugan.com/upgrade-php-wamp/
 [BlankPage]: ./assets/images/QuickStart/Blank.png
+[GettingStarted]: ./GettingStarted
