@@ -56,95 +56,95 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 
 ## Basic Templates
 
-`Markdown`-file (`.md`)
-```md
----
-Template: BootstrapTemplate
-Title: Markdown
----
+> `Markdown`-file (`.md`)
+> ```md
+> ---
+> Template: BootstrapTemplate
+> Title: Markdown
+> ---
+> 
+> <h1 class="display-4">{{ Title }}</h1>
+> 
+>   - This File is written in Markdown
+>   - Markdown is very easy to use
+> 
+> ## This is a heading
+> {%
+>     echo $this->Data['Title'].'<br />';
+>     for ($i = 0; $i < 3; $i++)
+>     {
+>         echo $i.'<br />';
+>     }
+> %}
+> ```
 
-<h1 class="display-4">{{ Title }}</h1>
+> PHP-snippet (`.inc.php`)
+> ```php
+> ---
+> Template: BootstrapTemplate
+> Title: PHP
+> ---
+> <?php
+>     echo '<h1>'.$this->Data['Title'].'</h1>';
+>     echo '
+>         <p>
+>             This is a page written in php.
+>         </p>';
+> ?>
+> ```
 
-  - This File is written in Markdown
-  - Markdown is very easy to use
+> HTML-page (`.html`)
+> ```html
+> ---
+> Template: BootstrapTemplate
+> Title: HTML
+> ---
+> <h1>{{ Title }}</h1>
+> <p>
+>     Lorem ipsum dolor sit amet,
+>     consetetur sadipscing elitr,
+>     sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+>     At vero eos et accusam et justo duo dolores et ea rebum.
+>     Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+>     Lorem ipsum dolor sit amet,
+>     consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
+>     At vero eos et accusam et justo duo dolores et ea rebum.
+>     Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+> </p>
+> ```
 
-## This is a heading
-{%
-    echo $this->Data['Title'].'<br />';
-    for ($i = 0; $i < 3; $i++)
-    {
-        echo $i.'<br />';
-    }
-%}
-```
+> Plain Text (`.txt`)
+> ```
+> # Plain <i>Text</i>
+> This is plain text...
+> Plain text-files don't support any kind of markup (not even html)
+> ```
 
-PHP-snippet (`.inc.php`)
-```php
----
-Template: BootstrapTemplate
-Title: PHP
----
-<?php
-    echo '<h1>'.$this->Data['Title'].'</h1>';
-    echo '
-        <p>
-            This is a page written in php.
-        </p>';
-?>
-```
-
-HTML-page (`.html`)
-```html
----
-Template: BootstrapTemplate
-Title: HTML
----
-<h1>{{ Title }}</h1>
-<p>
-    Lorem ipsum dolor sit amet,
-    consetetur sadipscing elitr,
-    sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
-    At vero eos et accusam et justo duo dolores et ea rebum.
-    Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-    Lorem ipsum dolor sit amet,
-    consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.
-    At vero eos et accusam et justo duo dolores et ea rebum.
-    Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-</p>
-```
-
-Plain Text (`.txt`)
-```
-# Plain <i>Text</i>
-This is plain text...
-Plain text-files don't support any kind of markup (not even html)
-```
-
-Object-Oriented PHP (`.php`)
-```php
-<?php
-    namespace { Your Namespace }\Pages;
-    use System\Web;
-    use ManuTh\TemPHPlate\Templates\BootstrapTemplate;
-    {
-        class { FileName (without extension) } extends Web\Page
-        {
-            public function Page()
-            {
-                $this->Template = new BootstrapTemplate($this);
-            }
-
-            protected function DrawInternal()
-            {
-                echo '
-                    <div class="container">
-                        <h1>TemPHPlate</h1>
-                    </div>';
-            }
-        }
-    }
-?>
-```
+> Object-Oriented PHP (`.php`)
+> ```php
+> <?php
+>     namespace { Your Namespace }\Pages;
+>     use System\Web;
+>     use ManuTh\TemPHPlate\Templates\BootstrapTemplate;
+>     {
+>         class { FileName (without extension) } extends Web\Page
+>         {
+>             public function Page()
+>             {
+>                 $this->Template = new BootstrapTemplate($this);
+>             }
+> 
+>             protected function DrawInternal()
+>             {
+>                 echo '
+>                     <div class="container">
+>                         <h1>TemPHPlate</h1>
+>                     </div>';
+>             }
+>         }
+>     }
+> ?>
+> ```
 
 <!--- References -->
 [SystemRequirements]: ./#requirements
