@@ -12,7 +12,7 @@ Create pages using ***Markdown*** or...
 Program your pages using ***Object Oriented PHP***-code
 
 TemPHPlate allows you to create Websites, Templates and Pages giving you the full control over your website's code.  
-You can write pages easilly and efficiently using...
+You can write pages easily and efficiently using...
   - `PHP`-snippets
   - `MarkDown`
   - `HTML`
@@ -22,7 +22,7 @@ You can write pages easilly and efficiently using...
   - A working Apache-Server with...
     - AllowOverride enabled
     - Apache's Rewrite module
-  - PHP as of ersion **7.1.9**
+  - PHP as of Version **7.1.9**
   - Optional
     - A Code-Editor (Recommended: [Visual Studio Code][VSCode])
 

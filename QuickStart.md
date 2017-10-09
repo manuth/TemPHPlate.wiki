@@ -5,11 +5,11 @@ Before you can get started you need to set up your environment.
 
 ## Setting up the Environment
 
-In this section we're going to make sure everything listed under [SystemRequirements] is installed on your PC.
+In this section we're going to make sure everything listed under ["Requirements"][SystemRequirements] is installed on your PC.
 
   - Install an AMP-environment on your PC such as...
     - [XAMPP]
-    - [WAMP] \(You'll need to update WAMP's PHP-version t0 7.1.9 using [this Guide][WampUpgrade]\)
+    - [WAMP] \(You'll need to update WAMP's PHP-version to 7.1.9 using [this Guide][WampUpgrade]\)
   - Grab a copy of TemPHPlate's latest release:  
       https://github.com/manuth/TemPHPlate/releases/
   - Extract the contents of the release-archive to your desired location inside the `htdocs`/`www`-folder
@@ -149,7 +149,7 @@ Object-Oriented PHP (`.php`)
 <!--- References -->
 [SystemRequirements]: ./#requirements
 [XAMPP]: https://www.apachefriends.org/download.html
-[WAMP]: [http://www.wampserver.com/]
+[WAMP]: http://www.wampserver.com/en/
 [WampUpgrade]: https://john-dugan.com/upgrade-php-wamp/
 [BlankPage]: ./assets/images/QuickStart/Blank.png
 [GettingStarted]: ./GettingStarted
