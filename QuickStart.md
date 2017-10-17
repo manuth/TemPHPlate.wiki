@@ -4,15 +4,17 @@ This short guide shows you how to get started as fast as possible.
 Before you can get started you need to set up your environment.
 
 ## Setting up the Environment
-
+If you don't have an own web-server you can install TemPHPlate locally in order to try it out.  
 In this section we're going to make sure everything listed under ["Requirements"][SystemRequirements] is installed on your PC.
 
   - Install an AMP-environment on your PC such as...
+    - Recommended: [WAMP]
     - [XAMPP]
-    - [WAMP] \(You'll need to update WAMP's PHP-version to 7.1.9 using [this Guide][WampUpgrade]\)
   - Grab a copy of TemPHPlate's latest release:  
       https://github.com/manuth/TemPHPlate/releases/
-  - Extract the contents of the release-archive to your desired location inside the `htdocs`/`www`-folder
+  - Extract the contents of the release-archive to your desired location inside your web-server's root-folder (mostly `htdocs` or `www`).
+
+Please make sure your AMP-environment is running PHP as of version **7.1.9**.
 
 After performing these steps you're done with setting up your environment.  
 Open up your web-browser and navigate to the root folder where you extracted your TemPHPlate release-archive.
@@ -35,7 +37,6 @@ Open up `/Properties/MenuBar.json`.
 Edit the menu-items with your favourite JSON-editor.
 
 ## Creating a new page
-
 Now you can create your first very own page.  
 Create a new file inside the folder `/Pages/`.
 
@@ -148,8 +149,7 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 
 <!--- References -->
 [SystemRequirements]: ./#requirements
-[XAMPP]: https://www.apachefriends.org/download.html
-[WAMP]: http://www.wampserver.com/en/
-[WampUpgrade]: https://john-dugan.com/upgrade-php-wamp/
-[BlankPage]: ./assets/images/QuickStart/Blank.png
+[XAMPP]: https://www.apachefriends.org/
+[WAMP]: http://www.wampserver.com/
+[BlankPage]: ./assets/images/DefaultPage.png
 [GettingStarted]: ./GettingStarted
