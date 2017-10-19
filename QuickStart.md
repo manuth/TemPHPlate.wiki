@@ -10,6 +10,8 @@ In this section we're going to make sure everything listed under ["Requirements"
   - Install an AMP-environment on your PC such as...
     - Recommended: [WAMP]
     - [XAMPP]
+      - Make sure you have the `php_intl`-plugin enabled!  
+        Please read [this blog-post][XAMPPIntl] for further instructions.
   - Grab a copy of TemPHPlate's latest release:  
       https://github.com/manuth/TemPHPlate/releases/
   - Extract the contents of the release-archive to your desired location inside your web-server's root-folder (mostly `htdocs` or `www`).
@@ -21,7 +23,7 @@ Open up your web-browser and navigate to the root folder where you extracted you
 
 If everything went well you'll get a page looking like this:
 
-![BlankPage]
+![DefaultPage]
 
 ## Adjusting the namespace
 Open up `/Pages/Page.php` and `/Properties/Config.json` using your favourite text-editor and change the namespace to whatever namespace you want to use.
@@ -149,7 +151,10 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 
 <!--- References -->
 [SystemRequirements]: ./#requirements
-[XAMPP]: https://www.apachefriends.org/
 [WAMP]: http://www.wampserver.com/
-[BlankPage]: ./assets/images/DefaultPage.png
+[XAMPP]: https://www.apachefriends.org/
+[XAMPPIntl]: http://www.ivangabriele.com/php-how-to-install-intl-extension-in-xampp/
 [GettingStarted]: ./GettingStarted
+
+<!--- Figures -->
+[DefaultPage]: ./assets/images/DefaultPage.png "The Default Page of TemPHPlate"
