@@ -26,13 +26,19 @@ If everything went well you'll get a page looking like this:
 ![DefaultPage]
 
 ## Adjusting the namespace
-Open up `/Pages/Page.php` and `/Properties/Config.json` using your favourite text-editor and change the namespace to whatever namespace you want to use.
+All pages, templates and classes you create using PHP must be in a certain namespace.  
+In this step you'll learn how to adjust the namespace.
+
+Open up `/Properties/Config.json` using your favourite text-editor and change the `Namespace`-property to whatever namespace you want to use.
 
 The naming-convention is as followed:
 
 ```
 { CompanyName }\{ SolutionName }
 ```
+
+> ***Note:***  
+> Read more about namespaces [here][PHPNamespaces]!
 
 ## Adjusting the menubar
 Open up `/Properties/MenuBar.json`.  
@@ -154,6 +160,7 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 [WAMP]: http://www.wampserver.com/
 [XAMPP]: https://www.apachefriends.org/
 [XAMPPIntl]: http://www.ivangabriele.com/php-how-to-install-intl-extension-in-xampp/
+[PHPNamespaces]: ./ProgrammingPHP#namespaces
 [GettingStarted]: ./GettingStarted
 
 <!--- Figures -->
