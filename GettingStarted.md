@@ -23,7 +23,7 @@ Following AMP-installers are available for Windows:
   - [XAMPP]
 
 For Unix- or macOS-users:  
-[XAMPP] is als available for any other platform.
+[XAMPP] is also available for any other platform.
 
 Please install one of those AMP-environments in order to get started.  
 **Make sure PHP as of version 7.1.9 is included!**
