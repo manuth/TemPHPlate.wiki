@@ -87,7 +87,7 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 > %}
 > ```
 
-> PHP-snippet (`.inc.php`)
+> `PHP`-snippet (`.inc.php`)
 > ```php
 > ---
 > Template: BootstrapTemplate
@@ -102,7 +102,7 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 > ?>
 > ```
 
-> HTML-page (`.html`)
+> `HTML`-page (`.html`)
 > ```html
 > ---
 > Template: BootstrapTemplate
@@ -129,7 +129,7 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 > Plain text-files don't support any kind of markup (not even html)
 > ```
 
-> Object-Oriented PHP (`.php`)
+> Object-Oriented `PHP` (`.php`)
 > ```php
 > <?php
 >     namespace { Your Namespace }\Pages;
