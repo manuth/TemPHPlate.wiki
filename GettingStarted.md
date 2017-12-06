@@ -1,5 +1,4 @@
 # Getting Started
-
 ## About TemPHPlate
 So what is `TemPHPlate` about?  
 TemPHPlate allows you to use provided templates containing things like menubars, footers, sidebars etc.  
@@ -91,7 +90,7 @@ Open up `Config.json` with your favourite JSON-editor and set the namespace you 
 This wiki is written assuming you have your namespace set to:
 
 ```
-My\Namespace
+MyCompany\MyWebsite
 ```
 
 Now you may want to modify the menu-items inside the menu-bar of your page.  
