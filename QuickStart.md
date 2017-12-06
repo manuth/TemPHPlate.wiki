@@ -1,5 +1,5 @@
 # Quick Start
-
+## Introduction
 This short guide shows you how to get started as fast as possible.  
 Before you can get started you need to set up your environment.
 
@@ -51,11 +51,11 @@ Create a new file inside the folder `/Pages/`.
 Have a look at the [Basic Templates](#basic-templates)-section for help.
 
 You can create following kinds of files:  
-  - An object-oriented PHP-file (`.php`)
+  - An object-oriented `PHP`-file (`.php`)
   - A `Markdown`-file (`.md`)
-  - A PHP-snippet (`.inc.php`)
-  - An HTML-page (`.html`)
-  - A plain text-file (no markup) (`.txt`)
+  - A `PHP`-snippet (`.inc.php`)
+  - An `HTML`-page (`.html`)
+  - A `Plain Text`-file (no markup) (`.txt`)
 
 Open up your browser and navigate to `{ TemPHPlate-root }/{ The file-name (without extension) }` in order to see the result.
 
@@ -122,7 +122,7 @@ Head over to the ["Getting Started"][GettingStarted]-page if you want to learn m
 > </p>
 > ```
 
-> Plain Text (`.txt`)
+> `Plain Text` (`.txt`)
 > ```
 > # Plain <i>Text</i>
 > This is plain text...
