@@ -282,5 +282,9 @@ TemPHPlate provides many useful classes allowing you to work with object-oriente
 | `Environment` | Provides useful information such as the root-path of `TemPHPlate`.                                  |
 | `Exception`   | A throwable object that supports all features named above.                                          |
 
+Now that you know how to use the advantages and features provided by `TemPHPlate`,
+please head back to [Page Authoring][PageAuthoring] in order to learn how to create pages.
+
 <!-- References -->
 [PHPRequire]: http://php.net/manual/de/function.require-once.php
+[PageAuthoring]: ./PageAuthoring
