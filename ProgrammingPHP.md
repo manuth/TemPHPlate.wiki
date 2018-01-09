@@ -263,7 +263,7 @@ class DocType extends Enum
 $docType = DocType::$HTML;          // Assigning the Text-flag to `$docType`
 echo $docType;                      // Output: "Text"
 echo $docType->Value;               // Output: "1"
-$docType->SetFlag(DocType::$PDF);  // Setting the HTML-flag
+$docType->SetFlag(DocType::$PDF);   // Setting the HTML-flag
 echo $docType;                      // Output: "Text, HTML"
 $docType->ClearFlag(DocTyp::$HTML); // Clearing the Text-flag
 echo $docType;                      // Output: "HTML"
