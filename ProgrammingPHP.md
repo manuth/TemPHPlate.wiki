@@ -23,7 +23,7 @@ Examples:
 | `\ManuTh\TemPHPlate\Templates\MaterialTemplate` | `/Templates/MaterialTemplate.php` |
 | `\My\Namespace\Pages\Login`                     | `/Pages/Login.php`                |
 
-If you don't follow this guideline you need to [`require`][PHPRequire] your php-file manually.
+If you don't follow this guideline you need to [`require`][PHPRequire] your php-files on your own.
 
 ## Constructors
 In order to use this feature your class needs to inherit the `System\Object`-class provided by TemPHPlate.  

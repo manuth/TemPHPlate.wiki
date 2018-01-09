@@ -46,7 +46,7 @@ For this wiki following path will be used as TemPHPlate's folder:
 C:\wamp64\www\MyDemo\
 ```
 
-Make sure your AMP-environment is running. Open up a web-browser and navigate to your TemPHPlate-root: `<http://localhost/MyDemo/>".
+Make sure your AMP-environment is running. Open up a web-browser and navigate to your TemPHPlate-root: "<http://localhost/MyDemo/>".
 
 If nothing went wrong you should get a page looking like this:
 
