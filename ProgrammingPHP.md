@@ -216,7 +216,8 @@ Enum-values have an auto-generated value. You can optionally declare a specific 
 public static $HTML = 10;
 ```
 
-You can set or unset flags using the `SetFlag` and the `ClearFlag`-method. And determining their values using the `Value`-property.
+You can set or unset flags using the `SetFlag` and the `ClearFlag`-method. And determining their values using the `Value`-property.  
+Please keep in mind that all your enum values must be a power of 2 in order to work with flags properly.
 
 Example:
 
