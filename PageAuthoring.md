@@ -28,7 +28,7 @@ You can either create a class implementing the `System\Web\IDrawable`-interface 
 When implementing the `System\Web\IDrawable`-interface your page will have no styles, no theme, no template etc.  
 This is desirable when creating JSON- or REST-APIs or something like that.
 
-This example classes shows you how to create a drawable content from scratch by implementing `IDrawable` or inheriting `Drawable`:
+These example classes show you how to create a drawable content from scratch by implementing `IDrawable` or inheriting `Drawable`:
 
 `/Pages/Example.php`:
 ```php
@@ -41,8 +41,8 @@ use System\Web\IDrawable;
          * Draws the object.
          *
          * @return string
-            * The content of the drawn object.
-            */
+         * The content of the drawn object.
+         */
         public function Draw() : string
         {
             return "<h1>Hello World</h1>";
@@ -58,6 +58,11 @@ use System\Web\Drawable;
 {
     class Example extends Drawable
     {
+        /**
+         * Draws the object.
+         * 
+         * @return void
+         */
         protected function DrawInternal()
         {
             echo "<h1>Hello World</h1>";
