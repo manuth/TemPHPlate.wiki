@@ -47,7 +47,7 @@ class Test extends Object
      */
     public function Test(string $name)
     {
-
+        $this->Base();
     }
 }
 ```
@@ -111,8 +111,8 @@ echo $test2->Name;
 
 ## Properties
 One of PHP's bigger disadvantages is: there are no properties.  
-Sometimes you may want to compute properties rather than store values into fields.  
-You could also use properties in order to make some values read-only.
+Sometimes you may want to program properties rather than store values into fields.  
+Properties are also useful in order to make some fields read-only.
 
 You can write getters by creating methods called `get{PropertyName}` and setters by creating methods called `set{PropertyName}`.  
 You can then invoke properties using `$variable->{PropertyName}`.  
@@ -134,7 +134,7 @@ class TestList extends Object
 
     public function getCount()
     {
-        return count($this->innerList);
+        return iterator_count($this->Iterator);
     }
 
     public function setCount($value)
@@ -159,8 +159,8 @@ class TestList extends Object
 
 $list = new TestList();
 echo $list->Count; // This will echo the number of elements in `$innerList`.
+                   // This wont trigger an error, even if `getIterator()` is called inside `getCount()`, since protected properties are accessible within the class.
 echo $list->Iterator; // This will trigger an error since `getIterator()` is protected.
-echo $list->Test(); // This won't trigger an error since `getIterator()` is accessible inside the `TestList` class.
 $list->Count = 0; // This will clear `$innerList`.
 ```
 
@@ -229,36 +229,42 @@ use System\Enum;
 class DocType extends Enum
 {
     /**
-     * @var DocType $Text
+     * @var DocType
+     * no document-type.
+     */
+    public static $None = 0;
+
+    /**
+     * @var DocType
      * A text-document.
      */
-    public static $Text;
+    public static $Text = 1;
 
     /**
-     * @var DocType $MarkDown
+     * @var DocType
      * A markdown-document.
      */
-    public static $MarkDown;
+    public static $MarkDown = 2;
     
     /**
-     * @var DocType $HTML
+     * @var DocType
      * An HTML-document.
      */
-    public static $HTML = 10;
+    public static $HTML = 4;
 
     /**
-     * @var DocType $PDF
+     * @var DocType
      * A PDF-document.
      */
-    public static $PDF;
+    public static $PDF = 8;
 }
 
-$docType = DocType::$Text;          // Assigning the Text-flag to `$docType`
+$docType = DocType::$HTML;          // Assigning the Text-flag to `$docType`
 echo $docType;                      // Output: "Text"
 echo $docType->Value;               // Output: "1"
-$docType->SetFlag(DocType::$HTML);  // Setting the HTML-flag
+$docType->SetFlag(DocType::$PDF);  // Setting the HTML-flag
 echo $docType;                      // Output: "Text, HTML"
-$docType->ClearFlag(DocTyp::$Text); // Clearing the Text-flag
+$docType->ClearFlag(DocTyp::$HTML); // Clearing the Text-flag
 echo $docType;                      // Output: "HTML"
 ```
 
