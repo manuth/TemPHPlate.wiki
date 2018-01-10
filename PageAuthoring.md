@@ -136,9 +136,9 @@ Content...
 ```
 
 You can define a template by setting the `Template`-property.  
-You can either provide a fully qualified class-name or just the name of name of the class.
+You can either provide a fully qualified class-name or just the name of the class.
 
-If you provide the name of the class only TemPHPlate will autoatically search for the Template-class inside the namespaces `ManuTh\TemPHPlate\Templates`, `MyCompany\MyWebsite\Templates` and `Templates`.
+If you provide the name of the class only, TemPHPlate will autoatically search for the Template-class inside the namespaces `ManuTh\TemPHPlate\Templates`, `MyCompany\MyWebsite\Templates` and `Templates`.
 
 #### Creating Pages using PHP-Scripts
 You may want to create pages using PHP-snippets rather than object-oriented PHP.  
