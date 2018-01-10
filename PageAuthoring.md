@@ -16,8 +16,13 @@ The ones that are written in object-oriented `PHP` and all the others.
 
 ## Creating Pages
 ### Creating Pages in OOP-`PHP`
-Object-Oriented PHP-Pages are classes which **must** implement from the `System\Web\IDrawable`-interface.  
+Object-Oriented PHP-Pages are classes which **must** implement from the `System\Web\IDrawable`-interface.    
 It's recommended to do this by deriving from the `System\Web\Page` class.
+
+Additionally Pages must be declared inside of one of following namespaces:
+  - `\ManuTh\TemPHPlate\Pages`
+  - `\Pages`
+  - `\MyCompany\MyWebsite\Pages`
 
 #### Creating a Drawable Content
 You can either create a class implementing the `System\Web\IDrawable`-interface or a class inheriting the `System\Web\Drawable`-class.
